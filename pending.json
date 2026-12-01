@@ -1,5 +1,1 @@
-{
-  "action": "init",
-  "request_id": "sync_models_eabf7797-4e20-46a9-993a-6ffbc3aebcf1",
-  "target_run_id": 46693555795
-}
+{"request_id":"13307848-713f-4b4f-9b03-bb7d19601105","prompt":"افحص ملفات المشروع وأصلح أي أخطاء برمجية أو مشاكل بناء","model":"opencode/big-pickle","action":"prompt","target_run_id":0,"code":"","seal_pubkey":"","attachments":[],"permission_id":"","permission_decision":"","permission_option_id":"","rule_to_allow":""}
