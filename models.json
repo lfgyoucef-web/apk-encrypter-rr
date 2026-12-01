@@ -1,0 +1,71 @@
+{
+  "models": [
+    {
+      "id": "opencode/beam-free",
+      "display_name": "Beam Free",
+      "provider_label": "opencode",
+      "is_free": true
+    },
+    {
+      "id": "opencode/big-pickle",
+      "display_name": "Big Pickle",
+      "provider_label": "opencode",
+      "is_free": true
+    },
+    {
+      "id": "opencode/deepseek-v4.1-flash-free",
+      "display_name": "Deepseek V4.1 Flash Free",
+      "provider_label": "opencode",
+      "is_free": true
+    },
+    {
+      "id": "opencode/flint-40b-free",
+      "display_name": "Flint 40b Free",
+      "provider_label": "opencode",
+      "is_free": true
+    },
+    {
+      "id": "opencode/hy4-flash-free",
+      "display_name": "Hy4 Flash Free",
+      "provider_label": "opencode",
+      "is_free": true
+    },
+    {
+      "id": "opencode/iceman-free",
+      "display_name": "Iceman Free",
+      "provider_label": "opencode",
+      "is_free": true
+    },
+    {
+      "id": "opencode/mimo-v2.6-flash-free",
+      "display_name": "Mimo V2.6 Flash Free",
+      "provider_label": "opencode",
+      "is_free": true
+    },
+    {
+      "id": "opencode/nemotron-3.5-lightning-free",
+      "display_name": "Nemotron 3.5 Lightning Free",
+      "provider_label": "opencode",
+      "is_free": true
+    },
+    {
+      "id": "opencode/nemotron-3.5-super-vl-free",
+      "display_name": "Nemotron 3.5 Super Vl Free",
+      "provider_label": "opencode",
+      "is_free": true
+    },
+    {
+      "id": "opencode/seaglass-alpha-free",
+      "display_name": "Seaglass Alpha Free",
+      "provider_label": "opencode",
+      "is_free": true
+    },
+    {
+      "id": "opencode/tidepool-alpha-free",
+      "display_name": "Tidepool Alpha Free",
+      "provider_label": "opencode",
+      "is_free": true
+    }
+  ],
+  "updated_at_epoch": 1796143104
+}
