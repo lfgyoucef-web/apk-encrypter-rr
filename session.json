@@ -5,7 +5,14 @@
   "idle_deadline_epoch": 0,
   "idle_timeout_seconds": 3600,
   "stream_text": "",
-  "build_status": "",
-  "steps": [],
-  "updated_at_epoch": 1796143144
+  "build_status": "building",
+  "steps": [
+    {
+      "id": "call_8c6acd2a7d3346ee9257624e",
+      "title": "Tool: bash",
+      "status": "done",
+      "detail": ""
+    }
+  ],
+  "updated_at_epoch": 1796143152
 }
