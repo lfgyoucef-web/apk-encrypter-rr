@@ -8,30 +8,6 @@
   "build_status": "building",
   "steps": [
     {
-      "id": "call_8c6acd2a7d3346ee9257624e",
-      "title": "Tool: bash",
-      "status": "done",
-      "detail": ""
-    },
-    {
-      "id": "call_10d01eaff0c94c5b85495096",
-      "title": "Tool: read",
-      "status": "done",
-      "detail": ""
-    },
-    {
-      "id": "call_3a896a73fdba4a42aae080b5",
-      "title": "Tool: read",
-      "status": "done",
-      "detail": ""
-    },
-    {
-      "id": "call_e206404eabbd4b9bb36a7976",
-      "title": "Tool: read",
-      "status": "done",
-      "detail": ""
-    },
-    {
       "id": "call_834cb30faebb4e36b3a772af",
       "title": "Tool: read",
       "status": "done",
@@ -90,7 +66,37 @@
       "title": "Tool: read",
       "status": "done",
       "detail": ""
+    },
+    {
+      "id": "call_ebfeaa42eded4cf2b7b325b8",
+      "title": "Tool: read",
+      "status": "done",
+      "detail": ""
+    },
+    {
+      "id": "call_9388ec048515493b87f57afe",
+      "title": "Tool: read",
+      "status": "done",
+      "detail": ""
+    },
+    {
+      "id": "call_f30d1ff59f874f54b4042717",
+      "title": "Tool: read",
+      "status": "done",
+      "detail": ""
+    },
+    {
+      "id": "call_f6d441adadcb4356bd4f888e",
+      "title": "Tool: read",
+      "status": "done",
+      "detail": ""
+    },
+    {
+      "id": "call_896e793a78bb4253b07bc59a",
+      "title": "Tool: read",
+      "status": "done",
+      "detail": ""
     }
   ],
-  "updated_at_epoch": 1796143162
+  "updated_at_epoch": 1796143165
 }
