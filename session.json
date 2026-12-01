@@ -8,12 +8,6 @@
   "build_status": "building",
   "steps": [
     {
-      "id": "call_834cb30faebb4e36b3a772af",
-      "title": "Tool: read",
-      "status": "done",
-      "detail": ""
-    },
-    {
       "id": "call_2effedfc5fec471d8563ec6c",
       "title": "Tool: read",
       "status": "done",
@@ -96,7 +90,13 @@
       "title": "Tool: read",
       "status": "done",
       "detail": ""
+    },
+    {
+      "id": "call_a54d21236e09439c85f4ce29",
+      "title": "Tool: bash",
+      "status": "done",
+      "detail": ""
     }
   ],
-  "updated_at_epoch": 1796143165
+  "updated_at_epoch": 1796143244
 }
